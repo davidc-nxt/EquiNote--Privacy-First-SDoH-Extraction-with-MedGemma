@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Video/temp files
+video_temp/
+build_video.py
+
+# Kaggle credentials
+kaggle.txt
